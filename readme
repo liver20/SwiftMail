@@ -1,1 +1,23 @@
-Swift Mail
+<p align="center">
+  <img src="./docs/swiftmail-logo-512.png" alt="Swift Mail" width="120" style="border-radius: 26px;" />
+</p>
+
+<h1 align="center">Swift Mail</h1>
+
+<p align="center">
+  <strong>Cliente de correo Android rápido, privado y personalizable con Material 3 Expressive, Glass UI y modo AMOLED puro.</strong><br/>
+  Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · IA multi-proveedor · Copia cifrada AES-256-GCM
+</p>
+
+---
+
+## Características principales
+
+### Cuentas y protocolos
+- **Multi-protocolo real:** Gmail (OAuth 2.0 / contraseña de aplicación), Outlook / Hotmail / Live / Microsoft 365 vía **Microsoft Graph API v1.0** (sin depender de IMAP), Exchange (EWS), Fastmail (JMAP), Yahoo, IMAP y POP3.
+- **Bandeja unificada y organización flexible:** barra lateral retráctil con 3 modos de vista, orden personalizado de cuentas, contadores estrictos de no leídos, carpetas personalizadas/ocultables y cambio rápido de cuenta desde la barra inferior.
+- **Conversaciones y productividad:** agrupación por hilos, correos fijados arriba, posponer (*Snooze*), envío programado, deshacer envío, plantillas reutilizables y widgets nativos de pantalla de inicio.
+
+### Lectura, búsqueda y redacción
+- **Visor HTML seguro y legible:** adaptación automática al modo oscuro con interruptor de papel claro en 1 toque, impresión en blanco, resolución de imágenes incrustadas (`cid:`), vista previa/descarga de adjuntos y exportación `.eml`.
+- **Buscador instantáneo local y en servidor:** búsqueda FTS4 local y búsqueda remota por asunto, remitente, texto completo o intervalo de fechas.
