@@ -1,10 +1,13 @@
-![Swift Mail](https://is.gd/jlcnu2)
+<p align="center">
+  <img src="./1798822438280.png" alt="Swift Mail" width="120" style="border-radius: 26px;" />
+</p>
 
-# Swift Mail
+<h1 align="center">Swift Mail</h1>
 
-**Cliente de correo Android rápido, privado y personalizable con Material 3 Expressive, Glass UI y modo AMOLED puro.**
-
-Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · IA multi-proveedor · Copia cifrada AES-256-GCM
+<p align="center">
+  <strong>Cliente de correo Android rápido, privado y personalizable con Material 3 Expressive, Glass UI y modo AMOLED puro.</strong><br/>
+  Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · IA multi-proveedor · Copia cifrada AES-256-GCM
+</p>
 
 ---
 
@@ -22,7 +25,7 @@ Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · I
 
 ### Privacidad, antispam y bajas
 - **Privacidad activa:** bloqueo de imágenes remotas por defecto, eliminación de píxeles de rastreo y parámetros UTM/tracking en enlaces, avisos de enlaces sospechosos, soporte **OpenPGP**, bloqueo biométrico por huella y bloqueo de capturas de pantalla.
-- **Antispam local:** verificación visual de SPF/DKIM/DMARC, sensibilidad ajustable y listas de remitentes, asuntos y dominios bloqueados o de confianza.
+- **Antispam local (`AntispamEngine`):** verificación visual de SPF/DKIM/DMARC, sensibilidad ajustable y listas de remitentes, asuntos y dominios bloqueados o de confianza.
 - **Anular suscripciones en 1 clic:** detección de boletines (RFC 2369 / RFC 8058) con baja directa y lista persistente sincronizada.
 - **Reglas de correo automáticas:** mueve o clasifica correos entrantes según remitente o asunto.
 
@@ -32,7 +35,7 @@ Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · I
 
 ### Diseño y personalización
 - **Material 3 Expressive + Glass UI:** colores dinámicos del fondo de pantalla (Android 12+), paletas personalizadas y modos **Sistema, Claro, Oscuro y AMOLED (`#000000`)**.
-- **Control total de la interfaz:** 5 estilos de icono de app, tipografía y tamaño de lectura configurables, barra de etiquetas arriba o abajo, gestos de deslizamiento personalizables y buscador integrado en Configuración.
+- **Control total de la interfaz:** 5 estilos de icono de app, tipografía y tamaño de lectura configurables, barra de etiquetas arriba o abajo, gestos de deslizamiento personalizables (doble acción izquierda/derecha) y buscador integrado en Configuración.
 
 ### Copias de seguridad cifradas y actualizaciones
 - **Bóveda cifrada E2E (`AES-256-GCM` + `PBKDF2-HMAC-SHA256`):** respalda y restaura cuentas, firmas, reglas, antispam, bajas de suscripciones y ajustes en Google Drive (`appDataFolder`), nube Gmail y almacenamiento persistente del dispositivo, con detección automática al iniciar sesión.
@@ -44,5 +47,7 @@ Multi-cuenta · Microsoft Graph · Gmail OAuth2 · IMAP / POP3 / JMAP / EWS · I
 - **Android 8.0 (API 26)** o superior.
 - Compilado con Kotlin, Jetpack Compose y Material 3 Expressive (target SDK 35).
 
-## Privacidad
-Swift Mail conecta directamente desde tu dispositivo con tus servidores de correo y tus propias claves de IA, sin servidores intermedios ni venta de datos. Consulta la política completa en [Política de privacidad](./docs/privacidad.html).
+## Compilación
+
+```bash
+./gradlew assembleDirectRelease
