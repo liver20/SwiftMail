@@ -1,4 +1,4 @@
-![Swift Mail](./swiftmail-icon-512.png)
+![Swift Mail](./1798822438280.png)
 
 # Swift Mail
 
