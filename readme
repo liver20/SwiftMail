@@ -21,3 +21,33 @@
 ### Lectura, búsqueda y redacción
 - **Visor HTML seguro y legible:** adaptación automática al modo oscuro con interruptor de papel claro en 1 toque, impresión en blanco, resolución de imágenes incrustadas (`cid:`), vista previa/descarga de adjuntos y exportación `.eml`.
 - **Buscador instantáneo local y en servidor:** búsqueda FTS4 local y búsqueda remota por asunto, remitente, texto completo o intervalo de fechas.
+- **Editor de firmas HTML:** diseño visual con logotipos incrustados, plantillas y asignación independiente por cuenta.
+
+### Privacidad, antispam y bajas
+- **Privacidad activa:** bloqueo de imágenes remotas por defecto, eliminación de píxeles de rastreo y parámetros UTM/tracking en enlaces, avisos de enlaces sospechosos, soporte **OpenPGP**, bloqueo biométrico por huella y bloqueo de capturas de pantalla.
+- **Antispam local (`AntispamEngine`):** verificación visual de SPF/DKIM/DMARC, sensibilidad ajustable y listas de remitentes, asuntos y dominios bloqueados o de confianza.
+- **Anular suscripciones en 1 clic:** detección de boletines (RFC 2369 / RFC 8058) con baja directa y lista persistente sincronizada.
+- **Reglas de correo automáticas:** mueve o clasifica correos entrantes según remitente o asunto.
+
+### Inteligencia Artificial y Calendario
+- **Asistente IA con tu propia API Key:** compatible con **Gemini, OpenAI (ChatGPT), Claude, DeepSeek, Groq, OpenRouter** o endpoint OpenAI personalizado para resumir correos, redactar respuestas y traducir correos HTML en 1 toque.
+- **Calendario integrado:** detección y respuesta (RSVP) a invitaciones `.ics`, recordatorios nativos y sincronización con Google Calendar.
+
+### Diseño y personalización
+- **Material 3 Expressive + Glass UI:** colores dinámicos del fondo de pantalla (Android 12+), paletas personalizadas y modos **Sistema, Claro, Oscuro y AMOLED (`#000000`)**.
+- **Control total de la interfaz:** 5 estilos de icono de app, tipografía y tamaño de lectura configurables, barra de etiquetas arriba o abajo, gestos de deslizamiento personalizables (doble acción izquierda/derecha) y buscador integrado en Configuración.
+
+### Copias de seguridad cifradas y actualizaciones
+- **Bóveda cifrada E2E (`AES-256-GCM` + `PBKDF2-HMAC-SHA256`):** respalda y restaura cuentas, firmas, reglas, antispam, bajas de suscripciones y ajustes en Google Drive (`appDataFolder`), nube Gmail y almacenamiento persistente del dispositivo, con detección automática al iniciar sesión.
+- **Actualizaciones integradas (edición Direct):** comprobación automática al abrir la app con verificación de firma y resumen **SHA-256**.
+
+---
+
+## Requisitos
+- **Android 8.0 (API 26)** o superior.
+- Compilado con Kotlin, Jetpack Compose y Material 3 Expressive (target SDK 35).
+
+## Compilación
+
+```bash
+./gradlew assembleDirectRelease
