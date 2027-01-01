@@ -1,4 +1,4 @@
-![Swift Mail](./1798822438280.png)
+![Swift Mail](https://is.gd/jlcnu2)
 
 # Swift Mail
 
