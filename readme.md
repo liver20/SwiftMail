@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./1798822438280.png" alt="Swift Mail" width="120" style="border-radius: 26px;" />
+  <img src="1798823823885.png" alt="Swift Mail" width="120" style="border-radius: 26px;" />
 </p>
 
 <h1 align="center">Swift Mail</h1>
